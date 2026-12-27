@@ -1,10 +1,10 @@
 {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Checks the pass-thru drivers installed on a Windows PC, for SAE J2534 pass-thru devices.",
     "homepage": "https://github.com/open-vehiqlabs/passthru-doctor",
     "license": "Apache-2.0",
-    "url": "https://github.com/open-vehiqlabs/passthru-doctor/releases/download/v1.0.1/passthru-doctor-1.0.1-windows.zip",
-    "hash": "62b521cfcc9ae822dc5e687a7319434d703e0ce7de49a252143d497a576cc5e2",
+    "url": "https://github.com/open-vehiqlabs/passthru-doctor/releases/download/v1.0.2/passthru-doctor-1.0.2-windows.zip",
+    "hash": "0970096b01ef08444a0e1f54de86ecc628dcdd99b446f889dbf256ef0946c1a4",
     "bin": "passthru-doctor.exe",
     "architecture": {
         "32bit": {
